@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>利用規約｜ゆびあそびランド</title>
+<style>*{box-sizing:border-box} body{margin:0;background:#aee4f5;color:#293953;font:16px/1.8 system-ui,sans-serif;padding:calc(16px + env(safe-area-inset-top)) 16px calc(16px + env(safe-area-inset-bottom))} main{max-width:640px;margin:auto;padding:20px;background:#fff;border-radius:28px;overflow-wrap:anywhere} h1{margin:0 0 8px;font-size:22px;line-height:1.4} h2{margin:24px 0 4px;font-size:17px} p,ul{margin:0 0 8px} ul{padding-left:1.3em} .back{display:none;min-height:52px;margin-bottom:12px;padding:0 20px;border:2px solid #293953;border-radius:18px;background:#fff;color:#293953;font:bold 16px system-ui,sans-serif}</style>
+<main>
+<button class="back">もどる</button>
+<h1>利用規約</h1>
+<p>iPhone アプリ「ゆびあそびランド」の使い方と購入についての決まりです。制定日：2026年12月26日</p>
+<h2>1. 使用の許諾</h2>
+<p>本アプリの使用には、<a id="eula" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple の標準使用許諾契約（EULA）</a>が適用されます。このページは、購入の内容などを補うものです。</p>
+<h2>2. 無料で遊べる範囲</h2>
+<p>5本の遊びは無料です。残りの遊びは、次のどちらかの購入で開きます。</p>
+<h2>3. 購入の種類</h2>
+<ul><li><b>ずっと遊べる</b>：1回だけのお支払いです。今後アプリに増える遊びも含みます。</li><li><b>1か月ずつ</b>：1か月ごとの自動更新です。使っている間、全部の遊びが開きます。解約すると、期間の終わりに無料の5本に戻ります。</li></ul>
+<p>値段は購入画面に表示します。お支払いは、購入を確定した時に Apple Account に請求されます。</p>
+<h2>4. 自動更新と解約</h2>
+<p>「1か月ずつ」は、期間が終わる24時間前までに解約しない限り自動で更新され、更新の前の24時間以内に次の1か月分が請求されます。解約と変更は、iPhone の「設定」の、ご自分の名前の「サブスクリプション」からできます。アプリを消しただけでは解約になりません。</p>
+<p>「1か月ずつ」を使っている方が「ずっと遊べる」を買っても、月額は自動では止まりません。お手数ですが解約をお願いします。</p>
+<h2>5. 返金と復元</h2>
+<p>返金の受け付けと判断は Apple が行います。機種を変えた時は、同じ Apple Account で「購入を復元」を押すと、もう一度お支払いせずに使えます。</p>
+<h2>6. お願い</h2>
+<p>お子さまが使う時は、保護者の方が見守ってください。購入は保護者の方が行ってください。</p>
+<h2>7. 販売者について</h2>
+<p>販売者の氏名・住所・電話番号は、下のメールアドレスへご請求いただければ、遅滞なくお知らせします。購入した遊びは、お支払いの確定後すぐに使えます。iOS 16 以上の iPhone が必要です。</p>
+<h2>8. 変更とお問い合わせ</h2>
+<p>遊びの内容は、改善のために変わることがあります。この決まりを変える時は、このページで知らせます。</p>
+<p>お問い合わせ：mays.shop.app@gmail.com</p>
+</main>
+<script>
+// もどるボタンは、アプリの中で開いた時だけ
+if (location.protocol === 'asobi:') { const b = document.querySelector('.back'); b.style.display = 'block'; b.onclick = () => { location.href = './' }
+  const e = document.querySelector('#eula'); if (e) e.onclick = v => { v.preventDefault(); webkit.messageHandlers.kounyu.postMessage({cmd:'eula', id:''}) } }
+</script>
+</html>

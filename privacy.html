@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>プライバシーポリシー｜ゆびあそびランド</title>
+<style>*{box-sizing:border-box} body{margin:0;background:#aee4f5;color:#293953;font:16px/1.8 system-ui,sans-serif;padding:calc(16px + env(safe-area-inset-top)) 16px calc(16px + env(safe-area-inset-bottom))} main{max-width:640px;margin:auto;padding:20px;background:#fff;border-radius:28px;overflow-wrap:anywhere} h1{margin:0 0 8px;font-size:22px;line-height:1.4} h2{margin:24px 0 4px;font-size:17px} p,ul{margin:0 0 8px} ul{padding-left:1.3em} .back{display:none;min-height:52px;margin-bottom:12px;padding:0 20px;border:2px solid #293953;border-radius:18px;background:#fff;color:#293953;font:bold 16px system-ui,sans-serif}</style>
+<main>
+<button class="back">もどる</button>
+<h1>プライバシーポリシー</h1>
+<p>iPhone アプリ「ゆびあそびランド」（以下「本アプリ」）での情報の扱いを説明します。制定日：2026年12月26日</p>
+<h2>1. 集める情報</h2>
+<p>人気の遊びを知るため、<b>保護者の方が「協力する」を選んだ時だけ</b>、次の回数を送ります。</p>
+<ul><li>遊びを開いた・最後まで遊んだ・もう一度遊んだ・別の日にまた遊んだ・すぐにやめた回数（遊びごと）</li><li>その回数を分けるための、お子さまの年齢（1〜5さい、6さい以上）と性別（こたえない、も選べます）</li><li>遊んだ年と月、アプリからかどうか</li></ul>
+<p>「3さい・男の子・ピザやさん・1回」のように、同じ年齢と性別の方の回数に足し合わせて記録します。ひとりひとりの記録は作りません。</p>
+<h2>2. 集めない情報</h2>
+<p>名前、誕生日、メールアドレス、位置、写真、声、広告用の番号、端末を見分ける番号は集めません。広告はなく、ほかのアプリやサイトでの行動も追いかけません。</p>
+<h2>3. 使いみち</h2>
+<p>遊びの改善と、新しい遊びを考えるためだけに使います。販売や、広告への利用はしません。</p>
+<h2>4. 保存と委託先</h2>
+<p>回数は Google LLC の Firebase Realtime Database（シンガポールのサーバー）に保存します。通信のしくみ上、IPアドレスなどの接続の情報は Google が受け取りますが、本アプリの記録には残しません。同社での扱いは Google のプライバシーポリシーに従います。それ以外の会社には渡しません。</p>
+<p>足し合わせた回数は、遊びの改善に必要な間保存し、不要になったら消します。</p>
+<h2>5. やめたい時・消したい時</h2>
+<p>一覧のいちばん下の「おうちの方へ」から、いつでも協力をやめられます。やめると、まだ送っていない回数は端末から消えます。すでに送った回数は、ほかの方の分と足し合わされていて誰のものか分からないため、個別に取り出して消すことはできません。</p>
+<h2>6. 端末の中だけに保存するもの</h2>
+<p>協力の答え、音を消す設定、開いた日付などは端末の中だけに保存します。アプリを消すと一緒に消えます。</p>
+<h2>7. 購入</h2>
+<p>お支払いは Apple が扱います。本アプリが、カード番号や Apple Account の情報を受け取ることはありません。購入しているかどうかだけを、端末の中で確かめます。</p>
+<h2>8. 変更とお問い合わせ</h2>
+<p>内容を変える時は、このページで知らせます。集める情報が増える時は、あらためて保護者の方に同意をお願いします。</p>
+<p>お問い合わせ：mays.shop.app@gmail.com</p>
+</main>
+<script>
+// もどるボタンは、アプリの中で開いた時だけ
+if (location.protocol === 'asobi:') { const b = document.querySelector('.back'); b.style.display = 'block'; b.onclick = () => { location.href = './' }
+  const e = document.querySelector('#eula'); if (e) e.onclick = v => { v.preventDefault(); webkit.messageHandlers.kounyu.postMessage({cmd:'eula', id:''}) } }
+</script>
+</html>
