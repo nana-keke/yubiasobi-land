@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>サポート｜ゆびあそびランド</title>
+<style>*{box-sizing:border-box} body{margin:0;background:#aee4f5;color:#293953;font:16px/1.8 system-ui,sans-serif;padding:calc(16px + env(safe-area-inset-top)) 16px calc(16px + env(safe-area-inset-bottom))} main{max-width:640px;margin:auto;padding:20px;background:#fff;border-radius:28px;overflow-wrap:anywhere} h1{margin:0 0 8px;font-size:22px;line-height:1.4} h2{margin:24px 0 4px;font-size:17px} p,ul{margin:0 0 8px} ul{padding-left:1.3em} .back{display:none;min-height:52px;margin-bottom:12px;padding:0 20px;border:2px solid #293953;border-radius:18px;background:#fff;color:#293953;font:bold 16px system-ui,sans-serif}</style>
+<main>
+<button class="back">もどる</button>
+<h1>サポート</h1>
+<p>iPhone アプリ「ゆびあそびランド」の、よくあるご質問とお問い合わせ先です。</p>
+<h2>音が出ない</h2>
+<p>遊びの左上のスピーカーの印を押すと、音のあり・なしが切り替わります。iPhone 本体の音量と消音モードもお確かめください。</p>
+<h2>鍵のついた遊びを開きたい</h2>
+<p>鍵のついた遊びを押し、大人の方の確認のあとに出る画面で購入できます。</p>
+<h2>機種を変えたら、また鍵がついた</h2>
+<p>同じ Apple Account で、一覧のいちばん下の「おうちの方へ」から「購入を復元」を押してください。もう一度のお支払いはいりません。</p>
+<h2>月額を解約したい</h2>
+<p>iPhone の「設定」の、ご自分の名前の「サブスクリプション」から解約できます。アプリの「おうちの方へ」からも開けます。</p>
+<h2>返金してほしい</h2>
+<p>返金の受け付けと判断は Apple が行います。<a href="https://reportaproblem.apple.com/">Apple の返金の受付ページ</a>をご利用ください。</p>
+<h2>お問い合わせ</h2>
+<p>mays.shop.app@gmail.com</p>
+<p><a href="privacy.html">プライバシーポリシー</a>　<a href="kiyaku.html">利用規約</a></p>
+</main>
+<script>
+// もどるボタンは、アプリの中で開いた時だけ
+if (location.protocol === 'asobi:') { const b = document.querySelector('.back'); b.style.display = 'block'; b.onclick = () => { location.href = './' }
+  const e = document.querySelector('#eula'); if (e) e.onclick = v => { v.preventDefault(); webkit.messageHandlers.kounyu.postMessage({cmd:'eula', id:''}) } }
+</script>
+</html>
